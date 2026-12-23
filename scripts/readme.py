@@ -19,7 +19,7 @@ import os
 REPO = "maximilianfeix/free-short-domains"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
 SHORTFREE = "https://github.com/maximilianfeix/shortfree"
-TLDS = ["com", "net", "de", "ai", "io", "dev", "app", "tools"]
+TLDS = ["gs", "gf", "cv", "ci", "lc"]
 RECENT = 30
 
 

@@ -34406,6 +34406,7 @@ cafa.is
 cafb.is
 cafc.is
 cafd.is
+cafe.is
 cafg.is
 cafh.is
 cafi.is
@@ -39104,7 +39105,6 @@ chhn.is
 chho.is
 chhp.is
 chhq.is
-chhr.is
 chhs.is
 chht.is
 chhu.is
@@ -41782,7 +41782,6 @@ clhy.is
 clhz.is
 clia.is
 clib.is
-clic.is
 clid.is
 clie.is
 clif.is
@@ -161125,6 +161124,7 @@ jire.is
 jirf.is
 jirg.is
 jirh.is
+jiri.is
 jirj.is
 jirk.is
 jirl.is
@@ -164986,7 +164986,6 @@ jokz.is
 jolb.is
 jolc.is
 jold.is
-jole.is
 jolf.is
 jolg.is
 jolh.is
@@ -413885,7 +413884,6 @@ xxxq.is
 xxxr.is
 xxxs.is
 xxxt.is
-xxxu.is
 xxxv.is
 xxxw.is
 xxxy.is
